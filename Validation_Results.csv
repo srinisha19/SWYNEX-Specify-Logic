@@ -1,0 +1,5 @@
+
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal_Input,1,1,PASS,screenshots/Simulation_Console_Output.png
+T02,Unknown_Input,x,x,PASS,screenshots/Simulation_Console_Output.png
+T03,High_Impedance_Input,x,x,PASS,screenshots/Simulation_Console_Output.png
